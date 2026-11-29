@@ -28,10 +28,10 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | --- | --- | --- |
 | prefers-color-scheme: dark | Stránka je v tmavém režimu čitelná | Ano |
 | prefers-contrast: more | Zvýší se kontrast, zvýrazní se okraje | Ano |
-| prefers-reduced-motion: reduce | Animace a přechody jso uvyplé | Ano |
+| prefers-reduced-motion: reduce | Animace a přechody jsou vyplé | Ano |
 | prefers-reduced-transparency: reduce | Stránka ani v základu nepoužívá průhlednost ani rozmazání, takže je stejná | Ano |
 | forced-colors: active | Barvy se přizpůsobí vynucenému barevnému schématu | Ano |
-| prefers-color-scheme: dark + prefers-contrast: more | Stránka je v tmavém režimu, ale zárověň je nastaven vysoký kontrast | Ano |
+| prefers-color-scheme: dark + prefers-contrast: more | Stránka je v tmavém režimu, ale zároveň je nastaven vysoký kontrast | Ano |
 
 ## Kritéria WCAG 2.2 úrovně A a AA
 
@@ -96,7 +96,7 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | 2.5.3 | Label in Name | A | Splněno | Viditelné texty odkazů odpovídají jejich přístupným názvům. |
 | 2.5.4 | Motion Actuation | A | Nevztahuje se | Stránka neobsahuje ovládání pomocí pohybu zařízení. |
 | 2.5.7 | Dragging Movements (nové) | AA | Nevztahuje se | Stránka neobsahuje prvky vyžadující přetahování. |
-| 2.5.8 Target Size (Minimum) (nové) | Splněno | Klikací plocha všech odkazů byla zvětšena a jejich rozměry byly ověřeny v Chrome DevTools. |
+| 2.5.8 | Target Size (Minimum) (nové) | AA | Splněno | Klikací plocha všech odkazů byla zvětšena a jejich rozměry byly ověřeny v Chrome DevTools. |
 
 ## 3. Understandable (Srozumitelnost)
 
