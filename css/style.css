@@ -204,3 +204,14 @@ footer {
     border: 1px solid CanvasText;
   }
 }
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    color-scheme: dark;
+    --background: #000000;
+    --text: #ffffff;
+    --link: #ffff00;
+    --alt-link: #ffff00;
+    --card: #000000;
+    --border: #ffffff;
+  }
+}
