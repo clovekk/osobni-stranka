@@ -10,12 +10,17 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 | Lighthouse (Accessibility) | 100 | 100 |
 | WAVE (Errors a Contrast Errors) | 0 Errors, 0 Contrast Errors, 0 Alerts | 0 Errors, 0 Contrast Errors, 0 Alerts |
 | Test klávesnicí | Funguje | Funguje|
+| W3C HTML Validator | Bez chyb | Bez chyb |
+| Přiblížení 200% a 400% | Obsah se naztrácí | Obsah se naztrácí |
+| Čtečka obrazovky (NVDA) | Správně čteno | Správně čteno |
 
 ## Nalezené problémy a jejich opravy
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Například: odkaz „Více“ bez popisu | WAVE | `a1b2c3d` | 2.4.4 |
+| Malá klikací plocha odkazů | Kontrola v devtools | `1041722` | 2.5.8 |
+| Alt obrázku prvního projektu byl přílíš obecný | Ruční kontrola souboru index.html | `6343a01` | 1.1.1 |
+| Alt obrázku druhého projektu byl taky přílíš obecný | Ruční kontrola souboru index.html | `8c4d5ec` | 1.1.1 |
 
 ## Test media rules
 
@@ -85,13 +90,13 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | 2.4.5 | Multiple Ways | AA | Nevztahuje se | Web obsahuje pouze jednu stránku, takže není potřeba více způsobů vyhledání stránky v rámci webu. |
 | 2.4.6 | Headings and Labels | AA | Splněno | Nadpisy a popisky sekcí jasně popisují jejich obsah. |
 | 2.4.7 | Focus Visible | AA | Splněno | Zaměřený odkaz má viditelný obrys pomocí :focus-visible. |
-| 2.4.11 | Focus Not Obscured (Minimum) | AA | Splněno | Zaměřené prvky zůstávají při procházení klávesnicí viditelné a nejsou zakryté. |
+| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | Splněno | Zaměřené prvky zůstávají při procházení klávesnicí viditelné a nejsou zakryté. |
 | 2.5.1 | Pointer Gestures | A | Nevztahuje se | Stránka nevyžaduje složitá vícedotyková nebo trajektoriová gesta. |
 | 2.5.2 | Pointer Cancellation | A | Splněno | Odkazy používají standardní HTML chování a aktivují se běžným kliknutím. |
 | 2.5.3 | Label in Name | A | Splněno | Viditelné texty odkazů odpovídají jejich přístupným názvům. |
 | 2.5.4 | Motion Actuation | A | Nevztahuje se | Stránka neobsahuje ovládání pomocí pohybu zařízení. |
-| 2.5.7 | Dragging Movements | AA | Nevztahuje se | Stránka neobsahuje prvky vyžadující přetahování. |
-| 2.5.8 | Target Size (Minimum) | AA | Nesplněno | Odkazy mají výšku pouze 17 CSS pixelů, takže nesplňují minimální rozměr 24 × 24 CSS pixelů. Bude opraveno. |
+| 2.5.7 | Dragging Movements (nové) | AA | Nevztahuje se | Stránka neobsahuje prvky vyžadující přetahování. |
+| 2.5.8 Target Size (Minimum) (nové) | Splněno | Klikací plocha všech odkazů byla zvětšena a jejich rozměry byly ověřeny v Chrome DevTools. |
 
 ## 3. Understandable (Srozumitelnost)
 
@@ -103,13 +108,13 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | 3.2.2 | On Input | A | Nevztahuje se | Stránka neobsahuje formulářová vstupní pole. |
 | 3.2.3 | Consistent Navigation | AA | Splněno | Navigace má jednoznačné a konzistentní pořadí odkazů. |
 | 3.2.4 | Consistent Identification | AA | Splněno | Odkazy a další prvky používají konzistentní označení. |
-| 3.2.6 | Consistent Help | A | Nevztahuje se | Stránka neobsahuje opakující se funkci nápovědy nebo podpory napříč více stránkami. |
+| 3.2.6 | Consistent Help (nové) | A | Nevztahuje se | Stránka neobsahuje opakující se funkci nápovědy nebo podpory napříč více stránkami. |
 | 3.3.1 | Error Identification | A | Nevztahuje se | Stránka neobsahuje formuláře, ve kterých by mohly vznikat chyby při zadávání údajů. |
 | 3.3.2 | Labels or Instructions | A | Nevztahuje se | Stránka neobsahuje formulářová pole vyžadující popisky nebo instrukce. |
 | 3.3.3 | Error Suggestion | AA | Nevztahuje se | Stránka neobsahuje formuláře, u kterých by bylo potřeba navrhovat opravu chybných údajů. |
 | 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | Nevztahuje se | Stránka neprovádí právní, finanční ani jiné důležité transakce. |
-| 3.3.7 | Redundant Entry | A | Nevztahuje se | Stránka neobsahuje vícekrokové formuláře vyžadující opakované zadávání údajů. |
-| 3.3.8 | Accessible Authentication (Minimum) | AA | Nevztahuje se | Stránka neobsahuje přihlašování ani ověřování identity. |
+| 3.3.7 | Redundant Entry (nové) | A | Nevztahuje se | Stránka neobsahuje vícekrokové formuláře vyžadující opakované zadávání údajů. |
+| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | Nevztahuje se | Stránka neobsahuje přihlašování ani ověřování identity. |
 
 ## 4. Robust (Robustnost)
 
