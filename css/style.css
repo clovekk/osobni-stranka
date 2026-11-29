@@ -89,14 +89,18 @@ footer {
   margin-top: 2rem;
 }
 
+/*Rozvrzeni pro tablet a vetsi*/
 @media (min-width: 40em) {
-  /* TODO */
+  /*Navigace je vodorovna*/
+  nav ul {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 1.5rem;
+  }
 }
-
 @media (min-width: 60em) {
   /* TODO */
 }
-
 @media (min-width: 80em) {
   /* TODO */
 }
