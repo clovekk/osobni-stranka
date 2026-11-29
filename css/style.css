@@ -3,6 +3,7 @@
   --background: #ffffff;
   --text: #222222;
   --link: #0645ad;
+  --alt-link: #00235c;
   --card: #f2f2f2;
   --border: #777777;
 }
@@ -12,6 +13,7 @@
     --background: #121212;
     --text: #f1f1f1;
     --link: #8ab4f8;
+    --alt-link: #cee1ff;
     --card: #242424;
     --border: #aaaaaa;
   }
@@ -43,6 +45,10 @@ h1, h2, h3 {
 /*Odkazy*/
 a {
   color: var(--link);
+  transition: color 0.3s;
+}
+a:hover, a:focus {
+  color: var(--alt-link);
 }
 /*Oznaceni vybranzch prvku*/
 a:focus-visible {
@@ -134,27 +140,24 @@ footer {
     --background: #ffffff;
     --text: #000000;
     --link: #0000cc;
+    --alt-link: #0000cc;
     --card: #ffffff;
     --border: #000000;
   }
-
   a {
     text-decoration: underline;
     text-decoration-thickness: 0.12em;
     text-underline-offset: 0.15em;
   }
-
   .card {
     border: 2px solid var(--border);
     background-image: none;
   }
-
   table,
   th,
   td {
     border: 2px solid var(--border);
   }
-
   body,
   main,
   header,
@@ -163,7 +166,12 @@ footer {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
