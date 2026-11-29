@@ -186,7 +186,21 @@ footer {
     -webkit-backdrop-filter: none;
   }
 }
-
 @media (forced-colors: active) {
-  /* TODO */
+  .card {
+    border: 2px solid ButtonText;
+    box-shadow: none;
+  }
+  a {
+    color: LinkText;
+    text-decoration: underline;
+  }
+  a:focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 4px;
+  }
+  th,
+  td {
+    border: 1px solid CanvasText;
+  }
 }
