@@ -98,8 +98,15 @@ footer {
     gap: 1.5rem;
   }
 }
+/*Rozvrzeni pro monitory*/
 @media (min-width: 60em) {
-  /* TODO */
+  /*Obsah je vic vzdusny*/
+  body {
+    padding: 2rem;
+  }
+  .card {
+    padding: 1.5rem;
+  }
 }
 @media (min-width: 80em) {
   /* TODO */
