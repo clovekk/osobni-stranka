@@ -45,7 +45,7 @@ h1, h2, h3 {
 /*Odkazy*/
 a {
   color: var(--link);
-  transition: color 0.2s;
+  transition: color 0.3s;
 }
 a:hover, a:focus {
   color: var(--alt-link);
@@ -166,7 +166,12 @@ footer {
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
