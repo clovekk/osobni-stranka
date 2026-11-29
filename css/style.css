@@ -44,6 +44,8 @@ h1, h2, h3 {
 }
 /*Odkazy*/
 a {
+  display: inline-block;
+  padding: 0.25rem 0;
   color: var(--link);
   transition: color 0.3s;
 }
