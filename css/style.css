@@ -128,11 +128,40 @@ footer {
     max-width: 75rem;
   }
 }
-
+/*Vyssi kontrast*/
 @media (prefers-contrast: more) {
-  /* TODO */
-}
+  :root {
+    --background: #ffffff;
+    --text: #000000;
+    --link: #0000cc;
+    --card: #ffffff;
+    --border: #000000;
+  }
 
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.12em;
+    text-underline-offset: 0.15em;
+  }
+
+  .card {
+    border: 2px solid var(--border);
+    background-image: none;
+  }
+
+  table,
+  th,
+  td {
+    border: 2px solid var(--border);
+  }
+
+  body,
+  main,
+  header,
+  footer {
+    background-image: none;
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   /* TODO */
 }
