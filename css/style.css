@@ -89,16 +89,34 @@ footer {
   margin-top: 2rem;
 }
 
+/*Rozvrzeni pro tablet a vetsi*/
 @media (min-width: 40em) {
-  /* TODO */
+  /*Navigace je vodorovna*/
+  nav ul {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 1.5rem;
+  }
 }
-
+/*Rozvrzeni pro monitory*/
 @media (min-width: 60em) {
-  /* TODO */
+  /*Obsah je vic vzdusny*/
+  body {
+    padding: 2rem;
+  }
+  .card {
+    padding: 1.5rem;
+  }
 }
-
+/*Rozvrzeni pro siroke monitory*/
 @media (min-width: 80em) {
-  /* TODO */
+  /*Obsah je jeste vic vzdusny*/
+  body {
+    padding: 2.5rem;
+  }
+  main {
+    max-width: 75rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
