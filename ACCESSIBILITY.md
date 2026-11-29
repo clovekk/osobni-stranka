@@ -68,52 +68,52 @@ Kritéria označená „nové“ přibyla ve verzi 2.2.
 | 1.4.12 | Text Spacing | AA | Splněno | Při zvětšení řádkování a rozestupů textu nedochází ke ztrátě obsahu ani čitelnosti. |
 | 1.4.13 | Content on Hover or Focus | AA | Splněno | Při najetí myší nebo zaměření odkazu se mění pouze jeho barva a nezobrazuje se žádný další obsah. |
 
-### 2 Operable (ovladatelnost)
+## 2. Operable (Ovladatelnost)
 
-| Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
-| --- | --- | --- | --- | --- |
-| 2.1.1 | Keyboard | A | TODO | TODO |
-| 2.1.2 | No Keyboard Trap | A | TODO | TODO |
-| 2.1.4 | Character Key Shortcuts | A | TODO | TODO |
-| 2.2.1 | Timing Adjustable | A | TODO | TODO |
-| 2.2.2 | Pause, Stop, Hide | A | TODO | TODO |
-| 2.3.1 | Three Flashes or Below Threshold | A | TODO | TODO |
-| 2.4.1 | Bypass Blocks | A | TODO | TODO |
-| 2.4.2 | Page Titled | A | TODO | TODO |
-| 2.4.3 | Focus Order | A | TODO | TODO |
-| 2.4.4 | Link Purpose (In Context) | A | TODO | TODO |
-| 2.4.5 | Multiple Ways | AA | TODO | TODO |
-| 2.4.6 | Headings and Labels | AA | TODO | TODO |
-| 2.4.7 | Focus Visible | AA | TODO | TODO |
-| 2.4.11 | Focus Not Obscured (Minimum) (nové) | AA | TODO | TODO |
-| 2.5.1 | Pointer Gestures | A | TODO | TODO |
-| 2.5.2 | Pointer Cancellation | A | TODO | TODO |
-| 2.5.3 | Label in Name | A | TODO | TODO |
-| 2.5.4 | Motion Actuation | A | TODO | TODO |
-| 2.5.7 | Dragging Movements (nové) | AA | TODO | TODO |
-| 2.5.8 | Target Size (Minimum) (nové) | AA | TODO | TODO |
+| Kritérium | Název | Úroveň | Stav | Odůvodnění |
+|---|---|---|---|---|
+| 2.1.1 | Keyboard | A | Splněno | Ovládání stránky pomocí klávesnice Tab, Shift+Tab a Enter funguje. |
+| 2.1.2 | No Keyboard Trap | A | Splněno | Při procházení stránky nevzniká past klávesnice. |
+| 2.1.4 | Character Key Shortcuts | A | Nevztahuje se | Stránka nepoužívá klávesové zkratky tvořené jednotlivými znaky. |
+| 2.2.1 | Timing Adjustable | A | Nevztahuje se | Stránka neobsahuje časové limity. |
+| 2.2.2 | Pause, Stop, Hide | A | Nevztahuje se | Stránka neobsahuje automaticky se pohybující ani aktualizující obsah. |
+| 2.3.1 | Three Flashes or Below Threshold | A | Nevztahuje se | Stránka neobsahuje blikající obsah. |
+| 2.4.1 | Bypass Blocks | A | Splněno | Stránka obsahuje odkaz „Přejít na obsah“, který umožňuje přeskočit navigaci. |
+| 2.4.2 | Page Titled | A | Splněno | Stránka má výstižný titulek „Adam Dluhoš – osobní stránka“. |
+| 2.4.3 | Focus Order | A | Splněno | Pořadí procházení pomocí klávesnice odpovídá logickému pořadí obsahu. |
+| 2.4.4 | Link Purpose (In Context) | A | Splněno | Odkazy v navigaci a kontaktní e-mail mají srozumitelný účel. |
+| 2.4.5 | Multiple Ways | AA | Nevztahuje se | Web obsahuje pouze jednu stránku, takže není potřeba více způsobů vyhledání stránky v rámci webu. |
+| 2.4.6 | Headings and Labels | AA | Splněno | Nadpisy a popisky sekcí jasně popisují jejich obsah. |
+| 2.4.7 | Focus Visible | AA | Splněno | Zaměřený odkaz má viditelný obrys pomocí :focus-visible. |
+| 2.4.11 | Focus Not Obscured (Minimum) | AA | Splněno | Zaměřené prvky zůstávají při procházení klávesnicí viditelné a nejsou zakryté. |
+| 2.5.1 | Pointer Gestures | A | Nevztahuje se | Stránka nevyžaduje složitá vícedotyková nebo trajektoriová gesta. |
+| 2.5.2 | Pointer Cancellation | A | Splněno | Odkazy používají standardní HTML chování a aktivují se běžným kliknutím. |
+| 2.5.3 | Label in Name | A | Splněno | Viditelné texty odkazů odpovídají jejich přístupným názvům. |
+| 2.5.4 | Motion Actuation | A | Nevztahuje se | Stránka neobsahuje ovládání pomocí pohybu zařízení. |
+| 2.5.7 | Dragging Movements | AA | Nevztahuje se | Stránka neobsahuje prvky vyžadující přetahování. |
+| 2.5.8 | Target Size (Minimum) | AA | Nesplněno | Odkazy mají výšku pouze 17 CSS pixelů, takže nesplňují minimální rozměr 24 × 24 CSS pixelů. Bude opraveno. |
 
-### 3 Understandable (srozumitelnost)
+## 3. Understandable (Srozumitelnost)
 
-| Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
-| --- | --- | --- | --- | --- |
-| 3.1.1 | Language of Page | A | TODO | TODO |
-| 3.1.2 | Language of Parts | AA | TODO | TODO |
-| 3.2.1 | On Focus | A | TODO | TODO |
-| 3.2.2 | On Input | A | TODO | TODO |
-| 3.2.3 | Consistent Navigation | AA | TODO | TODO |
-| 3.2.4 | Consistent Identification | AA | TODO | TODO |
-| 3.2.6 | Consistent Help (nové) | A | TODO | TODO |
-| 3.3.1 | Error Identification | A | TODO | TODO |
-| 3.3.2 | Labels or Instructions | A | TODO | TODO |
-| 3.3.3 | Error Suggestion | AA | TODO | TODO |
-| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | TODO | TODO |
-| 3.3.7 | Redundant Entry (nové) | A | TODO | TODO |
-| 3.3.8 | Accessible Authentication (Minimum) (nové) | AA | TODO | TODO |
+| Kritérium | Název | Úroveň | Stav | Odůvodnění |
+|---|---|---|---|---|
+| 3.1.1 | Language of Page | A | Splněno | HTML obsahuje lang="cs", takže jazyk stránky je správně určen. |
+| 3.1.2 | Language of Parts | AA | Splněno | Stránka je napsána česky a neobsahuje delší cizojazyčné úseky vyžadující samostatné určení jazyka. |
+| 3.2.1 | On Focus | A | Splněno | Zaměření odkazu nemění kontext ani automaticky nepřesměrovává uživatele. |
+| 3.2.2 | On Input | A | Nevztahuje se | Stránka neobsahuje formulářová vstupní pole. |
+| 3.2.3 | Consistent Navigation | AA | Splněno | Navigace má jednoznačné a konzistentní pořadí odkazů. |
+| 3.2.4 | Consistent Identification | AA | Splněno | Odkazy a další prvky používají konzistentní označení. |
+| 3.2.6 | Consistent Help | A | Nevztahuje se | Stránka neobsahuje opakující se funkci nápovědy nebo podpory napříč více stránkami. |
+| 3.3.1 | Error Identification | A | Nevztahuje se | Stránka neobsahuje formuláře, ve kterých by mohly vznikat chyby při zadávání údajů. |
+| 3.3.2 | Labels or Instructions | A | Nevztahuje se | Stránka neobsahuje formulářová pole vyžadující popisky nebo instrukce. |
+| 3.3.3 | Error Suggestion | AA | Nevztahuje se | Stránka neobsahuje formuláře, u kterých by bylo potřeba navrhovat opravu chybných údajů. |
+| 3.3.4 | Error Prevention (Legal, Financial, Data) | AA | Nevztahuje se | Stránka neprovádí právní, finanční ani jiné důležité transakce. |
+| 3.3.7 | Redundant Entry | A | Nevztahuje se | Stránka neobsahuje vícekrokové formuláře vyžadující opakované zadávání údajů. |
+| 3.3.8 | Accessible Authentication (Minimum) | AA | Nevztahuje se | Stránka neobsahuje přihlašování ani ověřování identity. |
 
-### 4 Robust (robustnost)
+## 4. Robust (Robustnost)
 
-| Kritérium | Název | Úroveň | Stav | Kde a jak / proč ne |
-| --- | --- | --- | --- | --- |
-| 4.1.2 | Name, Role, Value | A | TODO | TODO |
-| 4.1.3 | Status Messages | AA | TODO | TODO |
+| Kritérium | Název | Úroveň | Stav | Odůvodnění |
+|---|---|---|---|---|
+| 4.1.2 | Name, Role, Value | A | Splněno | Stránka používá standardní HTML prvky, sémantickou navigaci, odkazy a správně strukturovanou tabulku. HTML prošlo validací bez chyb a stránka byla vyzkoušena pomocí čtečky obrazovky NVDA. |
+| 4.1.3 | Status Messages | AA | Nevztahuje se | Stránka neobsahuje dynamické stavové zprávy, které by bylo potřeba oznamovat čtečce obrazovky. |
