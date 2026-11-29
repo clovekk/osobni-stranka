@@ -108,8 +108,15 @@ footer {
     padding: 1.5rem;
   }
 }
+/*Rozvrzeni pro siroke monitory*/
 @media (min-width: 80em) {
-  /* TODO */
+  /*Obsah je jeste vic vzdusny*/
+  body {
+    padding: 2.5rem;
+  }
+  main {
+    max-width: 75rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
