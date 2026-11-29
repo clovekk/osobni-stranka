@@ -1,3 +1,9 @@
+# Osobní stránka – Adam Dluhoš
+
+Moje osobní webová stránka, které obsahuje stručné informace o mně, můj osobní email, a také stručný přehled o 3 mých projektech, na kterých jsem v rámci studia pracoval. Stránka je vytvořena tak aby splňovala WCAG 2.2 na úrovni AA, a také má kvůli přístupnosti několik media rules, takže je přístupná i lidem, kteří potřebují speciální nastavení prohlížeče.
+
+**Odkaz na nasazenou verzi:** https://clovekk.github.io/osobni-stranka/
+
 ## Media rules
 
 | Media rule | Co se mění a proč |
